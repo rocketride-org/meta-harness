@@ -1,0 +1,58 @@
+# Open source meta-harnesses. Source for the table in README.md.
+# Stars and licenses read from the GitHub API on 2026-12-04.
+# kind: harness-of-harnesses | harness-optimizer | harness-generator | workflow-design
+# jobs: build | select | configure | orchestrate
+
+- name: RocketRide
+  repo: https://github.com/rocketride-org/rocketride-server
+  kind: harness-of-harnesses
+  jobs: [configure, orchestrate]
+  scope: Agents from five agent families, non-agent AI steps, code and data; self-hosted or cloud
+  stars: 19938
+  license: MIT
+  calls_itself_meta_harness: true
+
+- name: Omnigent
+  repo: https://github.com/omnigent-ai/omnigent
+  kind: harness-of-harnesses
+  jobs: [configure, orchestrate]
+  scope: Coding agents and agent SDKs side by side, with policies, spend caps and sandboxing
+  stars: 11674
+  license: Apache-2.0
+  calls_itself_meta_harness: true
+
+- name: Stanford Meta-Harness
+  repo: https://github.com/stanford-iris-lab/meta-harness
+  kind: harness-optimizer
+  jobs: [build, select]
+  scope: Searches for a better harness for one task (research code)
+  stars: 1834
+  license: MIT
+  calls_itself_meta_harness: true
+
+- name: ruvnet/metaharness
+  repo: https://github.com/ruvnet/metaharness
+  kind: harness-generator
+  jobs: [build]
+  scope: Scaffolds a project-specific harness you then own
+  stars: 769
+  license: MIT
+  calls_itself_meta_harness: true
+
+- name: SuperagenticAI/metaharness
+  repo: https://github.com/SuperagenticAI/metaharness
+  kind: harness-optimizer
+  jobs: [build, select]
+  scope: One coding-agent harness, based on the Stanford work
+  stars: 178
+  license: FSL-1.1-ALv2
+  calls_itself_meta_harness: true
+
+- name: SaehwanPark/meta-harness
+  repo: https://github.com/SaehwanPark/meta-harness
+  kind: workflow-design
+  jobs: [build]
+  scope: Reusable specialist skills and handoff artifacts across coding agents
+  stars: 149
+  license: Apache-2.0
+  calls_itself_meta_harness: true

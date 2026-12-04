@@ -1,0 +1,45 @@
+name: Add or correct a project
+description: Suggest a meta-harness for the comparison, or correct an existing entry
+title: "Project: "
+labels: [comparison]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Harness of harnesses
+        - Harness optimizer
+        - Harness generator
+        - Workflow design
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: jobs
+    attributes:
+      label: Jobs it does
+      options:
+        - label: Build
+        - label: Select
+        - label: Configure
+        - label: Orchestrate
+  - type: textarea
+    id: scope
+    attributes:
+      label: What it does, in one sentence
+    validations:
+      required: true
+  - type: checkboxes
+    id: relationship
+    attributes:
+      label: Relationship
+      options:
+        - label: I maintain or work on this project

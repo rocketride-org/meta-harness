@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you reference this guide, please cite it as below."
+title: "Meta-harness: a runnable starter and guide"
+abstract: "What a meta-harness is, which open source meta-harnesses exist, and a runnable example built on RocketRide, an open source AI meta-harness with an enterprise-grade runtime built on C++."
+authors:
+  - name: "RocketRide"
+repository-code: "https://github.com/rocketride-org/meta-harness-starter"
+url: "https://github.com/rocketride-org/rocketride-server"
+license: "CC-BY-4.0"
+keywords:
+  - meta-harness
+  - agent harness
+  - agent orchestration
+  - ai agents
+  - rocketride
+date-released: "2026-12-04"
